@@ -7,6 +7,8 @@ It is back again the time of the year to celebrate Hacktoberfest. This repositor
 
 <p>Every year in October, an open source event called Hacktoberfest inspires individuals all over the world to actively engage in and contribute to open source projects that are hosted on GitHub and GitLab. By taking part in this event, you may receive a free GitHub swag pack. You must submit 4 pull requests in order to receive that awesome swag pack.</p>
 
+<p>Hacktoberfest 2025 will officially start on October 1 and run until October 31. Registration for the event will begin on September 15.</p>
+
 
 ## Follow these step -:
 
